@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+            margin: 20px;
+        }
+        table{
+            width: 80%;
+            border-collapse: collapse;
+            margin-left: 10%;
+        }
+        table, th, td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+            font-family: cursive;
+            text-transform: capitalize;
+        }
+        tr:nth-child(even){
+            background-color: #394cf3;
+        }
+        tr:nth-child(odd){
+            background-color: #cd44a9;
+        }
+        tr:hover{
+            background-color: #d81616;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Student Details</h1>
+        <table border="3" cellpadding="5" cellspacing="5">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John Doe</td>
+                    <td>30</td>
+                    <td>Computer Science</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>Jane Smith</td>
+                    <td>25</td>
+                    <td>Mathematics</td>
+                    <td>B</td>
+                </tr>
+                <tr>
+                    <td>Bob Johnson</td>
+                    <td>28</td>
+                    <td>Physics</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>Alice Brown</td>
+                    <td>22</td>
+                    <td>Chemistry</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>Charlie Davis</td>
+                    <td>26</td>
+                    <td>Biology</td>
+                    <td>B</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Design</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        /* Text */
+        .text-box {
+            font-size: 18px;
+            text-align: center;
+            padding: 10px;
+            background: lightblue;
+            margin-bottom: 20px;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+            gap: 10px;
+        }
+
+        .box {
+            flex: 1;
+            padding: 30px;
+            text-align: center;
+            border: 2px solid black;
+            background: lightgreen;
+        }
+
+        /* ================= MEDIA QUERIES ================= */
+
+        /* Tablet */
+        @media (max-width: 768px) {
+            .text-box {
+                font-size: 16px;
+                background: orange;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            .text-box {
+                font-size: 12px;
+                background: red;
+                color: white;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Responsive Design Demo</h2>
+
+    <div class="text-box">
+        Resize the screen → Font & color will change
+    </div>
+
+    <div class="container">
+        <div class="box">Column 1</div>
+        <div class="box">Column 2</div>
+    </div>
+
+</body>
+</html>

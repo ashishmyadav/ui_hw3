@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox All Properties</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h2, h3 {
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .container {
+            display: flex;
+            border: 2px solid black;
+            height: 200px;
+            margin-top: 10px;
+        }
+
+        .item {
+            background: lightblue;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+            width: 60px;
+        }
+
+        .dir-row {
+            flex-direction: row;
+        }
+
+        .dir-column {
+            flex-direction: column;
+        }
+
+        .wrap {
+            flex-wrap: wrap;
+        }
+
+        .flow {
+            flex-flow: row wrap;
+        }
+
+        .justify {
+            justify-content: space-around;
+        }
+
+        .align-items {
+            align-items: center;
+        }
+
+        .align-content {
+            flex-wrap: wrap;
+            align-content: space-between;
+        }
+
+        .order .item1 {
+            order: 3;
+        }
+
+        .order .item2 {
+            order: 1;
+        }
+
+        .order .item3 {
+            order: 2;
+        }
+
+        .grow .item {
+            flex-grow: 1;
+        }
+
+        .shrink .item {
+            flex-shrink: 1;
+            width: 150px;
+        }
+
+        .basis .item {
+            flex-basis: 100px;
+        }
+
+        .align-self .item2 {
+            align-self: flex-end;
+            background: lightcoral;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Flexbox Complete Demo</h2>
+
+    <div class="section">
+        <h3>Flex Direction</h3>
+        <div class="container dir-column">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Flex Wrap</h3>
+        <div class="container wrap">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Flex Flow</h3>
+        <div class="container flow">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Justify Content</h3>
+        <div class="container justify">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Align Items</h3>
+        <div class="container align-items">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Align Content</h3>
+        <div class="container align-content">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+        </div>
+    </div>
+
+    <div class="section order">
+        <h3>Order</h3>
+        <div class="container">
+            <div class="item item1">1</div>
+            <div class="item item2">2</div>
+            <div class="item item3">3</div>
+        </div>
+    </div>
+
+    <div class="section grow">
+        <h3>Flex Grow</h3>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section shrink">
+        <h3>Flex Shrink</h3>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section basis">
+        <h3>Flex Basis</h3>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+    <div class="section align-self">
+        <h3>Align Self</h3>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item item2">2</div>
+            <div class="item">3</div>
+        </div>
+    </div>
+
+</body>
+</html>
